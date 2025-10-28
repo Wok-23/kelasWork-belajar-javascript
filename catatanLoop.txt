@@ -1,0 +1,107 @@
+Ada beberapa jenis loop pada JavaScript yang bisa digunakan tergantung kebutuhan, sebagai berikut:
+●        For
+Perulangan sesuai dengan nilai yang ditentukan di awal. For termasuk dalam counted loop karena sudah jelas berapa kali akan mengulang.
+
+●        While
+Perulangan dengan menyisipkan nilai boolean.
+
+●        Do While
+Perulangan dengan mengeksekusi kode terlebih dahulu, baru mengecek suatu kondisi.
+
+●        forEach
+Sama seperti fungsi For dalam perulangan.
+
+
+
+Looping String
+Sebuah proses untuk melakukan perulangan pada string. Proses looping string ini cocok digunakan pada For loop dengan mendefinisikan length dari string.
+Contoh Penerapan Looping String
+
+const exampleString = 'contoh'
+for (let i = 0; i < exampleString.length; i++) {
+    const char = exampleString[i];
+    console.log(char)
+
+
+
+While Loop
+While merupakan perulangan yang termasuk dalam uncounted loop. Namun, while juga dapat menjadi perulangan yang terhitung dengan memberikan counter di dalamnya.
+Basic Syntax While Loop
+while(condition){  
+    //code to be executed  
+}  
+Jika ingin mengubah while loop menjadi perulangan yang terhitung (counted), maka bisa dilakukan counter seperti pada sintaks berikut ini:
+while(condition){  
+    //code to be executed  
+    counter
+}  
+Perulangan while mengevaluasi kondisi di dalam tanda kurung (). Jika kondisi bernilai true, kode di dalam while loop dijalankan. Proses ini berlanjut hingga kondisi salah dan loop akan berhenti.
+
+
+
+Do While
+Sama seperti perulangan while, perbedaannya do while akan melakukan perulangan sebanyak 1 kali terlebih dahulu, baru mengecek kondisi yang ada di dalam kurung while.
+Basic Syntax Do While Loop
+do {
+    // body of loop
+} while(condition)
+Body of loop dieksekusi terlebih dahulu, kemudian kondisi akan dievaluasi. Jika kondisi bernilai true, body of loop akan dieksekusi lagi. Proses ini berlanjut hingga kondisi bernilai false, kemudian loop akan berhenti.
+
+
+
+
+Break
+Perintah break digunakan untuk ‘menghentikan secara paksa’ proses perulangan yang sedang berlangsung. Break biasanya digunakan setelah kondisi If, untuk menyeleksi ‘kapan’ perulangan harus dihentikan.
+Contoh Penerapan Break
+// program to print the value of i
+for (let i = 1; i <= 5; i++) {
+    if (i == 3) {
+        break;
+    }
+    console.log(i)
+}
+Dari penerapan di atas, output yang akan dihasilkan adalah angka 1 dan 2 karena tertera bahwa loop akan break di i == 3. Jadi, saat angka 3 telah dilakukan break.
+
+Continue
+Continue hanya akan menghentikan perulangan yang saat ini terjadi (1 iterasi saja), dan kemudian melanjutkan perulangan iterasi berikutnya, atau bisa disebut sebuah proses untuk ‘melewati’ 1 perulangan. Sama seperti perintah break, continue digunakan setelah kondisi If untuk menyeleksi ‘kapan’ perulangan harus dilewati.
+Contoh Penerapan Continue
+// program to print the value of i
+for (let i = 1; i <= 5; i++) {  
+    if (i == 3) {
+        continue;
+    }
+    console.log(i);
+}
+Dari penerapan di atas, output yang dihasilkan berupa angka 1, 2, 4, 5 karena telah dilakukan continue pada angka 3.
+
+
+
+Looping Backward
+Digunakan untuk mengeksekusi suatu perulangan dari angka terbesar ke terkecil (reverse). Pada dasarnya cara yang dilakukan sama dengan looping maju, namun fungsi yang membedakan adalah menggunakan i--. Berikut sintaks looping backward For 
+for (let index = 0; index < array.length; index--) {
+    const element = array[index];
+}
+
+
+
+Nested Loop
+Salah satu konsep programming yang cukup banyak dipakai dan cukup rumit untuk diimplementasikan. Nested looping adalah perulangan bersarang atau nested loop. Proses ini dapat digambarkan sebagai perulangan yang terjadi di dalam perulangan.
+Terdapat hal penting di mana pada nested loop, perulangan yang ada di dalam perulangan harus didefinisikan dengan nama yang berbeda.
+Contoh Nested For Loop
+// first loop
+for (let i = 1; i <= 3; i++) {
+    // second loop
+    for (let j = 1; j <= 3; j++) {
+        if (j == 2) {
+          continue;
+        }
+        console.log(`i = ${i}, j = ${j}`);
+    }
+}
+Ketika pernyataan continue dijalankan, iterasi saat ini akan dilewati. Oleh karena itu, nilai j = 2 tidak akan pernah ditampilkan dalam output. Sehingga yang akan ditampilkan adalah sebagai berikut:
+i = 1, j = 1
+i = 1, j = 3
+i = 2, j = 1
+i = 2, j = 3
+i = 3, j = 1
+i = 3, j = 3

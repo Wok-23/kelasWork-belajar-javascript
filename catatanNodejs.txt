@@ -1,0 +1,55 @@
+NPM
+Merupakan singkatan dari Node Package Manager, yaitu pengelola package yang memungkinkan developer JavaScript menemukan dan menginstal package kode ke aplikasi jaringan atau server-side.
+Fungsi NPM
+Fungsi npm dapat dijelaskan ke dalam 3 poin berikut:
+●        Repository
+Banyak digunakan untuk mempublikasikan proyek Node.js. Repository juga bisa menjadi tempat untuk para developer berbagi source code dengan user npm lainnya. Beberapa package yang bisa diunduh dari repository npm di antaranya seperti Angular, React, jQuery, dll.
+
+●        Command-Line interface (CLI)
+Digunakan untuk menjalankan, menginstal atau menghapus package serta mengelola versi atau dependensi.
+
+●        Registry
+Setiap package atau modul yang diinstal menggunakan CLI npm diunduh dari registry publik npm.
+Pada intinya, npm adalah package manager populer yang memungkinkan developer JavaScript saling berbagi dan menerapkan package dengan cepat dan mudah. Setiap proyek npm menyertakan file bernama package.json di direktori root yang berisi metadata proyek.
+
+Cara Inisialisasi NPM Modules
+●        Untuk menginisialisasi npm, tulis sintaks ‘npm init’ di terminal
+●        Jika proses berhasil, maka secara otomatis akan ada  file baru bernama ‘package.json’
+
+website module npm : npmjs.com
+syntax install : npm install nama_module
+
+
+
+Require Function
+Setelah berhasil mengunduh package atau library tertentu yang ingin digunakan, maka tahap selanjutnya adalah memanggil package tersebut menggunakan require function. Cara pemanggilan require function adalah dengan mendefinisikan nama variabel, lalu sama dengan nama module.
+Berikut contoh penulisan require function suatu modul
+const module = require(‘module’)
+Require function juga dapat berguna apabila ingin memanggil file lain yang ada di direktori workspace. 
+
+
+
+process.argv    
+Merupakan antarmuka pemrograman aplikasi inbuilt dari modul, berfungsi untuk menerima input dari terminal dan input ini dapat menerima argumen sebanyak mungkin.
+
+
+
+Demonstrasi Reading & Writing Files membahas cara membaca dan menulis file di direktori Node.js menggunakan metode synchronous & asynchronous, serta mengetahui kegunaan JSON dalam prosesnya. 
+Terdapat beberapa hal yang perlu diketahui, di antaranya:
+●        Fs (File System)
+Berfungsi untuk melakukan modifikasi terhadap file.
+
+●        JSON Parse
+Membuat suatu file menjadi array of object.
+
+●        writeFileSync
+Berfungsi untuk menulis file secara synchronous dan hanya menerima file yang ditulis dalam bentuk teks, misalnya menggunakan JSON Stringify.
+
+●        readFileSync
+Berfungsi untuk membaca file secara synchronous.
+
+●        writeFile
+Berfungsi untuk menulis file secara asynchronous.
+
+●        readFile
+Berfungsi untuk membaca file secara asynchronous.

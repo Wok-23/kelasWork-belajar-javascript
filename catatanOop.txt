@@ -1,0 +1,80 @@
+Class
+Class dan object adalah dua hal yang berbeda. Class merupakan rancangan dari suatu object, yang biasanya dalam pengimplementasian coding ditulis menggunakan huruf besar di awal kata dan tidak bisa di spasi (Misal: Smartphone). Sedangkan, Object adalah penerapan dari class tersebut. 
+//class
+class Smartphone {
+}
+//object
+const budiSmartphone = new Smartphone()
+const jojoSmartphone = new Smartphone()
+//antara object budi & jojo tidak sama
+
+
+
+Constructor
+Merupakan inisialisasi awal nilai yang harus dimiliki oleh suatu objek. Jadi, saat ingin membuat objek baru dari suatu class, maka langkah pertama yang harus dilakukan adalah mendefinisikan constructor. Sebagai kesimpulan, di dalam JavaScript semua properti untuk class harus ditulis dalam constructor.
+Berikut contoh penerapan Constructor dalam suatu Class Smartphone
+//class
+class Smartphone {
+    constructor (brand) {
+        this.brand = brand
+        this.madeIn = 'Indonesia' //this merujuk pada class Smartphone
+    }
+    }
+    //object
+    const budiSmartphone = new Smartphone('iphun')
+    const jojoSmartphone = new Smartphone('siomay')
+
+    console.log(budiSmartphone)
+    console.log(jojoSmartphone)
+Dari penerapan ini, maka akan dihasilkan output:
+●   console.log(budiSmartphone)
+Smartphone { brand: 'iphun', madeIn: 'Indonesia' }
+●   console.log(jojoSmartphone)
+Smartphone { brand: 'siomay', madeIn: 'Indonesia' }
+
+
+
+Class Fields
+Mendefinisikan akses yang dimiliki oleh setiap class. Terdapat access modifier yang berguna untuk mengatur aksesibilitas member dari sebuah class. Access modifier dibagi menjadi 3 jenis, yaitu private, protected dan public.
+●        Private
+Modifier yang paling restrictive atau bersifat membatasi, di mana akses hanya untuk method yang didefinisikan di dalam class yang sama.
+●        Protected
+Modifier yang mirip private, namun dapat diakses oleh class turunannya.
+Sebagai catatan: Private & protected tidak didukung oleh ES2015/ES6. Sehingga hasil compile pada JavaScript tidak menggunakan modifier private & protected.
+●        Public
+Modifier yang paling bebas, dapat diakses dari mana saja.
+
+
+
+Getter & Setter
+Di dalam ES6 JavaScript, telah diperkenalkan sintaks baru, yaitu getter & setter. Getter digunakan untuk mengambil data dari properti asli, lalu di return atau diolah terlebih dahulu. Misalnya, saat melakukan pengecekan suatu properti adalah null atau tidak null. Sintaks getter dapat didefinisikan sebagai berikut
+get getName() {
+    return this.firstName;
+}
+
+Sedangkan, setter digunakan untuk menerapkan nilai pada sesuatu properti atau datanya bisa diolah terlebih dahulu. Misalnya, saat ingin melakukan encrypt password sebelum disimpan di dalam JavaScript class. Sintaks setter dapat didefinisikan sebagai berikut 
+set changeName(newName) {
+    this.firstName = newName;
+}
+
+
+
+Four Principles of OOP
+Terdapat 4 prinsip yang mendasari konsep pemrograman OOP, yaitu encapsulation, abstraction, inheritance dan polymorphism.
+●        Encapsulation
+Prinsip enkapsulasi atau kapsulisasi dalam OOP dilakukan ketika setiap objek dalam pemrograman dapat mempertahankan keadaan privat di dalam sebuah class. Dengan begitu, objek lain tidak dapat sembarangan mengakses status objek tertentu secara langsung.
+Meski begitu, objek lain tetap dapat memanggil daftar fungsi yang memiliki sifat public. Enkapsulasi secara umum adalah klasifikasi dari logika objek.
+Misal ada class Harimau, logika-logika yang masuk dalam class ini adalah mengaum, belang, karnivora, dan lainnya sesuai sifat unik dari Harimau. Namun, tidak menutup kemungkinan ada variabel publik yang diterima oleh objek class lain seperti makan, berburu, berlari, dan sebagainya.
+
+●        Abstraction
+Abstraksi merupakan proses pemilihan data dari kumpulan data yang sangat besar, untuk menunjukkan hanya detail relevan saja yang menjadi objek.
+Misal, saat ingin membuat aplikasi kencan daring, maka kemungkinan informasi yang dikumpulkan akan sangat banyak dan tidak semuanya diperlukan. Untuk memilih informasi yang relevan, maka dilakukan proses pemilihan informasi pengguna, yang disebut sebagai abstraksi.
+
+●        Inheritance
+Inheritance merupakan kemampuan suatu objek dalam memperoleh beberapa atau bahkan semua properti dari objek lain dalam pemrograman OOP. Seperti dimisalkan seorang anak yang mewarisi sifat-sifat orang tuanya.
+Misalnya, objek Anggur masuk dalam klasifikasi Buah. Lalu, Anggur ini memperoleh properti dari class Buah, seperti mengandung biji, berdaging, dan sebagainya.
+Hal ini serupa dengan objek lain dari class Buah tersebut, sehingga sub-class atau objek Anggur memperoleh sifat-sifat utama dari class Buah, ditambah dengan beberapa sifat unik objek itu sendiri.
+
+●        Polymorphism
+Polimorfisme merupakan prinsip OOP untuk menggunakan class atau klasifikasi objek persis seperti induknya, sehingga tidak ada kebingungan dengan tipe-tipe campuran. Hal ini disebabkan karena sub-class atau objek menyimpan fungsi dan metodenya sendiri secara unik.
+Misalnya, bagaimana seekor hewan bersuara. Setiap hewan mengeluarkan suara, namun apabila suara atau fungsi ini diimplementasikan oleh hewan lainnya, maka output suara tersebut akan berbeda-beda.

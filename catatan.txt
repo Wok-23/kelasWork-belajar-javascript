@@ -1,0 +1,152 @@
+Di JavaScript terdapat 3 variabel, di antaranya:
+● Var Digunakan pada versi awal JavaScript yang nilai variabelnya dapat diubah dengan nilai lain.
+
+● Let Digunakan di versi ES6 dan nilainya dapat diubah dan dipengaruhi oleh suatu scope.
+
+● Const Nilai variabel yang nilainya tidak bisa diubah atau diperbarui.
+
+
+
+Peraturan dalam Penamaan Variabel
+●        camelCase
+Berbentuk seperti unta dengan memberi ‘punuk’ untuk setiap awal kata kedua dan seterusnya. Misal, firstName.
+
+●        snake_case
+Spasi diisi dengan garis bawah. Misal, first_name.
+
+
+Dalam JavaScript terdapat simbol-simbol yang mewakili operasi matematika, di antaranya:
+Assignment (=)
+Digunakan apabila ingin memberikan nilai pada suatu variabel. Berikut contoh penerapan assignment 
+//Assignment Operator
+let firstName
+firstName = 'Agus'
+console.log(firstName)
+ 
+Adding (+)
+Digunakan apabila ingin menggunakan operator pertambahan dengan menggunakan simbol ‘+’. Berikut contoh penerapan adding 
+//Adding
+const number1 = 9
+const number2 = 10
+const result = number1+number2
+console.log(number1+number2)
+console.log(result)
+ 
+Multiplying (*)
+Digunakan apabila ingin menggunakan operator perkalian. Dalam JavaScript perkalian dilambangkan dengan tanda bintang ‘*’. Berikut contoh penerapan multiplying
+//Multiplying
+const resultMultiply = 9 * 10
+console.log(resultMultiply)
+ 
+Comparison (==,  !=, >, <)
+Digunakan apabila ingin melakukan komparasi atau perbandingan dari suatu nilai. Terdapat beberapa macam operator komparasi, di antaranya:
+●        ==
+Digunakan untuk membandingkan nilai sama dengan.
+
+●        !==
+Digunakan untuk membandingkan nilai tidak sama dengan.
+
+●        > & <
+Digunakan untuk membandingkan nilai lebih besar dan lebih kecil. Dapat juga ditambah dengan sama dengan (>= & <=) untuk membandingkan nilai sama dengan lebih besar dan sama dengan lebih kecil.
+
+
+
+Index & Length
+Index & length merupakan komponen penting dalam proses memodifikasi sebuah string. Index menunjukkan posisi nilai yang sedang ditunjuk. Secara default, index akan dimulai dari angka 0. Sedangkan, length menggambarkan jumlah baris dari string yang ada. Perhatikan contoh dibawah ini:
+
+const word ='AKU'
+●     Index
+Index 0 menggambarkan A, index 1 menggambarkan K dan index 2 menggambarkan U. Untuk memanggil index huruf K dari ‘AKU’, maka ditulis dengan rumus word[1].
+
+●     Length
+Memiliki length sebanyak 3.
+
+
+
+slice
+Digunakan untuk mengambil sebagian dari nilai string. Berikut contoh penerapan slice untuk mengambil kata ‘Agus’ 
+let nama = 'Aku Agus'
+console.log(nama.slice(4))
+//Index ke-4 adalah huruf ‘A’ dari kata Agus
+ 
+trim
+Digunakan untuk menghilangkan white space atau spasi dalam string. Berikut contoh penerapan trim
+const variable2 = ' Aku Agus '
+console.log(variable2.trim())
+//Hasilnya spasi akan menghilang
+ 
+toUpperCase
+Digunakan untuk membuat tulisan menjadi uppercase atau menjadi huruf kapital. Berikut contoh penerapan toUpperCase
+const variable3 = 'belajar'
+console.log(variable3.toUpperCase())
+//Hasilnya akan menjadi BELAJAR
+ 
+toLowerCase
+Digunakan untuk membuat tulisan menjadi lowercase atau dari kapital diubah menjadi huruf kecil. Berikut contoh penerapan toLowerCase
+const variable4 = 'BELAJAR'
+console.log(variable4.toLowerCase())
+//Hasilnya akan menjadi belajar
+
+
+
+String Concatenation
+Merupakan penggabungan dua string atau lebih. Penerapan ini bisa dilakukan menggunakan string concat, tanda tambah (+), maupun template literals.
+●        Concat
+Cara untuk menggabungkan 2 string atau lebih menggunakan sintaks ‘.concat’.
+
+●        Tanda Tambah (+)
+Cara untuk menggabungkan string dengan tanda tambah (+). Pastikan telah menggunakan tanda petik (‘’) untuk mengoperasikannya.
+
+●        Template Literal
+Cara untuk menggabungkan string ke dalam kalimat, bertujuan agar penulisan menjadi lebih rapi dan mudah. Caranya dengan mengawali kalimat menggunakan tanda kutip (``), lalu panggil variabel dengan sintaks ${nama_variabel}.
+
+
+
+●        Math.Random
+Merupakan math function yang berfungsi untuk menghasilkan angka dari 0 sampai 1 atau angka desimal secara acak.
+
+●        Math.Round
+Merupakan math function yang digunakan untuk pembulatan mengikuti angka terdekat.
+
+●        Math.Ceil
+Merupakan math function yang digunakan untuk pembulatan angka ke atas.
+
+●        Math.Floor
+Merupakan math function yang digunakan untuk pembulatan angka ke bawah.
+
+Beberapa Operator Logika
+●        Dan menggunakan lambang ‘&&’
+●        Atau menggunakan lambang ‘||’
+●        Negasi atau not menggunakan lambang ‘!’
+
+
+
+Equality Operators
+Digunakan untuk menyatakan sama dengan di JavaScript. Terdapat 2 cara untuk mendefinisikan equality operators, yaitu menggunakan ‘==’ dan ‘===’. Operator ‘==’ hanya membandingkan value tanpa membandingkan tipe datanya. Sedangkan operator ‘===’ melihat tipe datanya.
+Misal terdapat nilai 9 == ‘9’, maka hasilnya akan true. Sedangkan jika 9 === ‘9’, hasilnya akan false. Fungsi ini juga berlaku untuk inequality operator atau tidak sama dengan (!==). Equality operators digunakan ketika ingin mengetahui suatu kondisi true atau false.
+
+
+
+If Else statement digunakan untuk menentukan keputusan berdasarkan kondisi tertentu. Dalam If statement terdapat Else If, yaitu berupa kondisi selanjutnya jika kondisi pertama (if) tidak terpenuhi. Ada juga Else, yaitu apabila kondisi Else If tidak juga terpenuhi, maka akan dilempar ke Else.
+If Else statement dapat digambarkan sebagai berikut: 
+const coba = condition
+if (condition1) {
+    console.log('response to your condition1')
+} else if (condition2) {
+    console.log('response to your condition2')
+} else {
+    console.log('condition else')
+}
+
+
+
+Switch Statement
+Pada dasarnya, penerapan switch statement sama dengan if else. Namun, kondisi yang diolah dalam switch lebih sederhana dan cenderung monoton.
+Basic Syntax Switch Statement
+switch (key) {
+    case value:
+        break;
+
+    default:
+        break;
+}
